@@ -19,7 +19,7 @@ Free Cloud account имеет ограничения:
 
 В качестве решения задания пришлите скриншот меню Projects.
 
-<img width="1920" height="1080" alt="Screenshot_20250807_175338" src="https://github.com/user-attachments/assets/473bc933-c914-45b3-820b-061e1615a61b" />
+<img width="1920" height="1080" alt="Screenshot_20250807_175431" src="https://github.com/user-attachments/assets/18b5703b-9b0c-42e5-a6cb-78612290827b" />
 
 
 ## Задание 2
